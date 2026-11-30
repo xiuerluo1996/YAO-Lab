@@ -159,6 +159,19 @@
       "category": "lab",
       "cover": "/assets/uploads/group-retreat.jpg",
       "description": "Yao lab held a team-building activity on Lamma Island."
+    },
+    {
+      "title": "Xiuer completed PolyU RSAP (Outgoing) programme at University of Groningen",
+      "date": "2025-12-01",
+      "location": "Groningen, Netherlands",
+      "category": "award",
+      "cover": "/assets/uploads/rug1.jpg",
+      "description": "From April 1 to December 1, 2025, Xiuer joined the Groningen Biomolecular Sciences and Biotechnology Institute at the University of Groningen as a visiting PhD student, conducting research under the supervision of Prof. Giovanni Maglia and Dr Andrea Bonini.",
+      "images": [
+        {
+          "image": "/assets/uploads/微信图片_20261130181536_415_8.jpg"
+        }
+      ]
     }
   ]
 }
