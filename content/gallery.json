@@ -45,6 +45,14 @@
       ]
     },
     {
+      "title": "Jessie made a Poster Presentation at IMSC 2026",
+      "date": "2026-08-26",
+      "location": "Lyon, France",
+      "category": "poster",
+      "cover": "/assets/uploads/jessie-imsc.jpg",
+      "description": "Jessie made a Poster Presentation at te 26th International Mass Spectrometry Conference (IMSC 2026)"
+    },
+    {
       "title": "Congratulations to Yi Qi on successfully completing her doctoral defense.",
       "date": "2026-07-30",
       "location": "The Hong Kong Polytechnic University",
@@ -97,6 +105,14 @@
       "location": "The Hong Kong Polytechnic University",
       "category": "award",
       "cover": "/assets/uploads/lena.jpg"
+    },
+    {
+      "title": "Jessie made a Poster Presentation at HUPO 2025",
+      "date": "2025-11-10",
+      "location": "Toronto, Canada",
+      "category": "poster",
+      "description": "Jessie made a Poster Presentation at the 24th Human Proteome Organization (HUPO) World Congress in 2025",
+      "cover": "/assets/uploads/jessie-hupo.jpg"
     },
     {
       "title": "第八届华人质谱研讨会暨2024年无机和同位素质谱学术会议",
