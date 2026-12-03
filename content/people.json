@@ -168,24 +168,14 @@
   ],
   "alumni": [
     {
-      "name": "Dr. Suying Li",
-      "period": "2016-2022",
-      "status": "Scientific Officer, PolyU Shenzhen Research Institute"
-    },
-    {
-      "name": "Dr. Jianying Wang",
-      "period": "2016-2022",
-      "status": "Inspection Manager, 3S BIO INC"
+      "name": "Dr. Qi Yi",
+      "period": "2021-2026",
+      "status": "WuXi AppTec"
     },
     {
       "name": "Dr. Patrick Tsz Fung Wong",
       "period": "2016.12—2026.07",
       "status": "Scientific Officer, The Hong Kong Polytechnic University"
-    },
-    {
-      "name": "Dr. Qi Yi",
-      "period": "2021-2026",
-      "status": "WuXi AppTec"
     },
     {
       "name": "Dr. Chengxi Liu",
@@ -213,14 +203,19 @@
       "status": "Senior Lecturer, Tung Wah College"
     },
     {
-      "name": "Dr. Liwen Huang",
-      "period": "2015-2020",
-      "status": "Researcher of Jinhua Institute of Zhejiang University, founder of Jinhua Zhike Biotechnology Company"
+      "name": "Dr. Deejay Suen Yui MAK",
+      "period": "2019-2024",
+      "status": "Assistant Professor, Tung Wah College"
     },
     {
-      "name": "Dr. Bin Hu",
-      "period": "2010—2017",
-      "status": "Professor, Jinan University, Guangzhou, China"
+      "name": "Dr. Suying Li",
+      "period": "2016-2022",
+      "status": "Scientific Officer, PolyU Shenzhen Research Institute"
+    },
+    {
+      "name": "Dr. Jianying Wang",
+      "period": "2016-2022",
+      "status": "Inspection Manager, 3S BIO INC"
     },
     {
       "name": "Mr. Jun Dai",
@@ -228,9 +223,9 @@
       "status": "Phd candidate, City University of Hong Kong"
     },
     {
-      "name": "Dr. Deejay Suen Yui MAK",
-      "period": "2019-2024",
-      "status": "Assistant Professor, Tung Wah College"
+      "name": "Dr. Liwen Huang",
+      "period": "2015-2020",
+      "status": "Researcher of Jinhua Institute of Zhejiang University, founder of Jinhua Zhike Biotechnology Company"
     },
     {
       "name": "Dr. Haidi Yin",
@@ -263,6 +258,11 @@
     {
       "name": "CHOI Yi Ching",
       "period": "Graduation year: 2017"
+    },
+    {
+      "name": "Dr. Bin Hu",
+      "period": "2010—2017",
+      "status": "Professor, Jinan University, Guangzhou, China"
     },
     {
       "name": "TSOI Wing Yu Iris",
