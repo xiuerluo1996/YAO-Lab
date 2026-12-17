@@ -1,290 +1,306 @@
 {
-  "rap": [
+  "research_staff": [
     {
       "prefix": "Dr.",
-      "name": "Cheuk Chi Ng (2025.10-now)",
+      "name": "Cheuk Chi Ng",
+      "role": "Research Assistant Professor",
+      "period": "2025.10-now",
       "bio": "I got my PhD in Chemistry in the University of New South Wales under Prof Justin Gooding in 2011. My research interests lie in the intersection of mass spectrometry, proteomics and information technology, in projects such as peptide drug discovery and data storage in peptides and proteins. My hobbies are hiking and running and combination of both.",
       "photo": "/assets/uploads/a_ng-cheukchi.png"
-    }
-  ],
-  "postdocs": [
+    },
     {
       "prefix": "Dr.",
       "name": "Weiwei Chen",
+      "role": "Postdoctoral Fellow",
       "bio": "Chiral Powerlifting",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/wwei.c_2026-09-24-20.33.17_img_1914.jpeg"
     },
     {
       "prefix": "Dr.",
-      "name": "Xuewei Lin (2024.04—now)",
+      "name": "Xuewei Lin",
+      "role": "Postdoctoral Fellow",
+      "period": "2024.04—now",
       "bio": "LIN Xuewei obtained a Bachelor of Engineering degree from Zhejiang University and a Doctor of Philosophy from The Hong Kong Polytechnic University. Her research interests lie in the development of mass spectrometry-based approaches for applications in food safety, chiral recognition, and metal affinity.",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/lin-xuewei.jpg"
     },
     {
       "prefix": "Dr.",
-      "name": "Chengyi Xie (2025.11—now)",
-      "bio": "I'm graduated from Hong Kong Baptist University.\nMy current research interest is high resolution mass spectrometry imaging. ",
-      "email": "",
-      "link": "",
+      "name": "Chengyi Xie",
+      "role": "Postdoctoral Fellow",
+      "period": "2025.11—now",
+      "bio": "I'm graduated from Hong Kong Baptist University.\nMy current research interest is high resolution mass spectrometry imaging.",
       "photo": "/assets/uploads/xie-chengyi.jpg"
     },
     {
       "prefix": "Dr.",
-      "name": "Michael Ho Yin Ma (2026.11-now)",
+      "name": "Michael Ho Yin Ma",
+      "role": "Postdoctoral Fellow",
+      "period": "2026.11-now",
       "bio": "",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/michael_2026-09-24-17.43.03_mic-passport.jpg"
+    },
+    {
+      "name": "Kelly Wing Tung Leung",
+      "role": "Research Assistant",
+      "period": "2026.09-now"
+    },
+    {
+      "name": "Hin Tung Chan",
+      "role": "Research Assistant",
+      "period": "2026.10-now",
+      "bio": "Hello, I'm Kelly Chan. I completed my BSc in Analytical Sciences for Testing and Certification at PolyU. I am interested in analytical chemistry, mass spectrometry, and chiral recognition, and I have just joined Prof. Yao's group as a Research Assistant. Outside the lab, I enjoy listening to music and jogging. I look forward to learning from the team and contributing to the group's research.",
+      "photo": "/assets/uploads/xuantong.jpeg"
     }
   ],
-  "phd": [
+  "postgraduate_student": [
     {
-      "prefix": "Mr.",
-      "name": "Yin Zhou         (2020.09—now)",
-      "bio": "Yin Zhou obtained his BA degree in 2020 with a major in ecology and evolutionary biology and minor in computer science from the University of Colorado Boulder. He is now a PhD student in the Hong Kong Polytechnic University and focus on the topic of data storage using biomolecules. ",
-      "email": "",
-      "link": "",
+      "name": "Yin Zhou",
+      "role": "PhD student",
+      "period": "2020.09—now",
+      "bio": "Yin Zhou obtained his BA degree in 2020 with a major in ecology and evolutionary biology and minor in computer science from the University of Colorado Boulder. He is now a PhD student in the Hong Kong Polytechnic University and focus on the topic of data storage using biomolecules.",
       "photo": "/assets/uploads/zhouyin.jpg"
     },
     {
-      "prefix": "Mr.",
-      "name": "Xiuer Luo (2022.09—now)",
-      "bio": "I am a PhD student at the Hong Kong Polythechnic University.  I obtained my Bachelor's  degree in Food Quality and Safety from Nanchang University and Master's degree in Food Science and Engineering from South China University of Tchnology. My PhD research focuses on nanopore protein sequencing and nanopore proteomics. Outside of research, I enjoy staying active through badminton, climbing, and hiking, while also relaxing with movies and spending time with animals.",
-      "email": "",
-      "link": "",
+      "name": "Xiuer Luo",
+      "role": "PhD student",
+      "period": "2022.09—now",
+      "bio": "I am a PhD student at the Hong Kong Polythechnic University. I obtained my Bachelor's degree in Food Quality and Safety from Nanchang University and Master's degree in Food Science and Engineering from South China University of Tchnology. My PhD research focuses on nanopore protein sequencing and nanopore proteomics. Outside of research, I enjoy staying active through badminton, climbing, and hiking, while also relaxing with movies and spending time with animals.",
       "photo": "/assets/uploads/luo-xiuer.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Elena Bolonova (2022.09—now)",
-      "bio": "Research interests: HDX-MS, Protein Conformational Dynamics, Protein Thermodynamics   Education:  The Saint Petersburg State University (Bachelor in Applied Mathematics and Physics), The Moscow State University (Masters in Biology)   Hobbies: Badminton, Hiking",
-      "email": "",
-      "link": "",
+      "name": "Elena Bolonova",
+      "role": "PhD student",
+      "period": "2022.09—now",
+      "bio": "Research interests: HDX-MS, Protein Conformational Dynamics, Protein Thermodynamics   Education: The Saint Petersburg State University (Bachelor in Applied Mathematics and Physics), The Moscow State University (Masters in Biology)   Hobbies: Badminton, Hiking",
       "photo": "/assets/uploads/lena-bolonova.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Jessie Wing Yin Wu (2022.09—now)",
-      "bio": "I graduated with a degree in Applied Biology and Biotechnology from The Hong Kong Polytechnic University. My research interests lie in the macrophage biology and innate immunity, particularly how macrophage-intrinsic proteins regulate receptors-mediated recognition and phagocytosis of different targets, from bacterial pathogens to cancer cells. Outside the lab, I enjoy relaxing at home and taking things slow. ",
-      "email": "",
-      "link": "",
+      "name": "Jessie Wing Yin Wu",
+      "role": "PhD student",
+      "period": "2022.09—now",
+      "bio": "I graduated with a degree in Applied Biology and Biotechnology from The Hong Kong Polytechnic University. My research interests lie in the macrophage biology and innate immunity, particularly how macrophage-intrinsic proteins regulate receptors-mediated recognition and phagocytosis of different targets, from bacterial pathogens to cancer cells. Outside the lab, I enjoy relaxing at home and taking things slow.",
       "photo": "/assets/uploads/jessie.jpeg"
     },
     {
-      "prefix": "Mr.",
-      "name": "Devin Siu Leung Chau (2023.09—now)",
-      "bio": "I am a PhD student with an interdisciplinary background in Traditional Chinese Medicine and analytical chemistry. My current research focuses on the mechanisms of drug resistance in protein kinase-related diseases; utilizing hydrogen-deuterium exchange mass spectrometry (HDX-MS) and native mass spectrometry (native MS). I aim to elucidate the dynamic structural changes and conformational transitions in proteins that drive therapeutic resistance. ",
-      "email": "",
-      "link": "",
+      "name": "Devin Siu Leung Chau",
+      "role": "PhD student",
+      "period": "2023.09—now",
+      "bio": "I am a PhD student with an interdisciplinary background in Traditional Chinese Medicine and analytical chemistry. My current research focuses on the mechanisms of drug resistance in protein kinase-related diseases; utilizing hydrogen-deuterium exchange mass spectrometry (HDX-MS) and native mass spectrometry (native MS). I aim to elucidate the dynamic structural changes and conformational transitions in proteins that drive therapeutic resistance.",
       "photo": "/assets/uploads/devin.png"
     },
     {
-      "prefix": "Mr.",
-      "name": "Biming Zhong (2023.09-now)",
+      "name": "Biming Zhong",
+      "role": "PhD student",
+      "period": "2023.09-now",
       "bio": "Thinking before doing",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/elvis_2026-10-04-03.08.15_elvis.jpg"
     },
     {
-      "prefix": "Mr.",
-      "name": "Zezhong Feng (2023.09—now)",
+      "name": "Zezhong Feng",
+      "role": "PhD student",
+      "period": "2023.09—now",
       "bio": "My research mainly focus on the screening, identification (by HRMS) and test of the peptide/small molecule drugs against several pathogenic proteins.",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/feng-zezhong.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Chang Zhao (2023.09—now)",
+      "name": "Chang Zhao",
+      "role": "PhD student",
+      "period": "2023.09—now",
       "bio": "My research focus on investigating protein confomational dynamics with mass spectrometry and molecular dynamics simulation.",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/zhao-chang.jpeg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Jiayu Lin (2024.01—now)",
-      "bio": "My research focused on chemical biology and chemoproteomics, particularly the development of NAD-based photoaffinity and fluorescent probes to study NAD-associated proteins and pathways. I use mass spectrometry for molecular characterization, quantitative proteomics, and protein modification analysis. \nB. Sc. in Guang Dong University of Technology; M. Sc. in Jinan University ",
-      "email": "",
-      "link": "",
+      "name": "Jiayu Lin",
+      "role": "PhD student",
+      "period": "2024.01—now",
+      "bio": "My research focused on chemical biology and chemoproteomics, particularly the development of NAD-based photoaffinity and fluorescent probes to study NAD-associated proteins and pathways. I use mass spectrometry for molecular characterization, quantitative proteomics, and protein modification analysis.\nB. Sc. in Guang Dong University of Technology; M. Sc. in Jinan University",
       "photo": "/assets/uploads/lin-jiayu.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Haimei Shi (2024.01—now)",
+      "name": "Haimei Shi",
+      "role": "PhD student",
+      "period": "2024.01—now",
       "bio": "Joint Ph.D. Student (PolyU/SIAT) | M.S. in Chemical Biology (Fudan University)\nFocus: Phage functional protein mining and novel antimicrobial development.\nOcean enthusiast & handcraft lover.",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/sh-haimei.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Feifan Shi (2024.05—now)",
+      "name": "Feifan Shi",
+      "role": "PhD student",
+      "period": "2024.05—now",
       "bio": "Feifan Shi is currently a PhD student in the Department of Life Sciences within the School of Science at The Hong Kong Polytechnic University. She obtained her bachelor's degree from Shenyang Pharmaceutical University in 2021 and then earned her master's degree from The University of Manchester, where she majored in clinical biochemistry. Her research interests focus on peptide drug discovery.",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/shi-feifan.jpg"
     },
     {
-      "prefix": "Miss.",
-      "name": "Chen Yuan (2026.09—now)",
+      "name": "Chen Yuan",
+      "role": "PhD student",
+      "period": "2026.09—now",
       "bio": "",
-      "email": "",
-      "link": "",
       "photo": "/assets/uploads/yuan-chen.jpg"
     },
     {
-      "prefix": "Mr.",
-      "name": "Yiwei Zeng (2025.09—now）",
-      "bio": "My research interst focus on protein functional study, chemical biology, and de novo protein design. I enjoying exploring ways of combining chemistry, biology, and computation to solve challenging problems. ",
-      "email": "",
-      "link": "",
+      "name": "Yiwei Zeng",
+      "role": "PhD student",
+      "period": "2025.09—now",
+      "bio": "My research interst focus on protein functional study, chemical biology, and de novo protein design. I enjoying exploring ways of combining chemistry, biology, and computation to solve challenging problems.",
       "photo": "/assets/uploads/zeng-yiwe.jpeg"
-    }
-  ],
-  "visiting": [
-    {
-      "name": "Chao Wang",
-      "from": "I am Wang Chao, an exchange student from Guangdong University of Technology. My research focuses on the development of single-cell metabolomics methods and the construction of data processing pipelines. I mainly conduct my research using mass spectrometry. In my spare time, I enjoy sports such as basketball and swimming.",
-      "period": " 2026.01-2027.01"
-    }
-  ],
-  "ra": [
-    {
-      "prefix": "Miss.",
-      "name": "Kelly Wing Tung Leung (2026.09-now)"
     },
     {
-      "prefix": "Miss.",
-      "name": "Hin Tung Chan (2026.10-now)",
-      "bio": "Hello, I'm Kelly Chan. I completed my BSc in Analytical Sciences for Testing and Certification at PolyU. I am interested in analytical chemistry, mass spectrometry, and chiral recognition, and I have just joined Prof. Yao's group as a Research Assistant. Outside the lab, I enjoy listening to music and jogging. I look forward to learning from the team and contributing to the group's research.",
-      "photo": "/assets/uploads/xuantong.jpeg"
+      "name": "Chao Wang",
+      "role": "PhD student (visiting)",
+      "period": "2026.01-2027.01",
+      "bio": "I am Wang Chao, an exchange student from Guangdong University of Technology. My research focuses on the development of single-cell metabolomics methods and the construction of data processing pipelines. I mainly conduct my research using mass spectrometry. In my spare time, I enjoy sports such as basketball and swimming."
     }
   ],
   "alumni": [
     {
       "name": "Dr. Qi Yi",
+      "role": "",
       "period": "2021-2026",
       "status": "WuXi AppTec"
     },
     {
       "name": "Dr. Patrick Tsz Fung Wong",
+      "role": "",
       "period": "2016.12—2026.07",
       "status": "Scientific Officer, The Hong Kong Polytechnic University"
     },
     {
       "name": "Dr. Chengxi Liu",
+      "role": "",
       "period": "2021-2026",
       "status": "Lin Gang Laboratory, Shanghai"
     },
     {
       "name": "Dr. Qinyu Jia",
+      "role": "",
       "period": "2021-2026",
       "status": "Postdoc, Washington University in St. Louis"
     },
     {
       "name": "Dr. Dong Zhang",
+      "role": "",
       "period": "2019-2026",
       "status": "Postdoc， CUHK"
     },
     {
       "name": "Dr. Dongqi Han",
+      "role": "",
       "period": "2019-2025",
       "status": "NA"
     },
     {
       "name": "Dr. Eugene Zhen Yan Li",
+      "role": "",
       "period": "2016.12—2024.07",
       "status": "Senior Lecturer, Tung Wah College"
     },
     {
       "name": "Dr. Deejay Suen Yui MAK",
+      "role": "",
       "period": "2019-2024",
       "status": "Assistant Professor, Tung Wah College"
     },
     {
       "name": "Dr. Suying Li",
+      "role": "",
       "period": "2016-2022",
       "status": "Scientific Officer, PolyU Shenzhen Research Institute"
     },
     {
       "name": "Dr. Jianying Wang",
+      "role": "",
       "period": "2016-2022",
       "status": "Inspection Manager, 3S BIO INC"
     },
     {
       "name": "Mr. Jun Dai",
+      "role": "",
       "period": "2020-2022",
       "status": "Phd candidate, City University of Hong Kong"
     },
     {
       "name": "Dr. Liwen Huang",
+      "role": "",
       "period": "2015-2020",
       "status": "Researcher of Jinhua Institute of Zhejiang University, founder of Jinhua Zhike Biotechnology Company"
     },
     {
       "name": "Dr. Haidi Yin",
-      "status": " Deputy Director of Bio-Tech Center (Bio-Tech Center), Shenzhen Medical Academy of Research and Translation: Shenzhen, Guangdong, CN",
-      "period": "2015-2021"
+      "role": "",
+      "period": "2015-2021",
+      "status": " Deputy Director of Bio-Tech Center (Bio-Tech Center), Shenzhen Medical Academy of Research and Translation: Shenzhen, Guangdong, CN"
     },
     {
       "name": "Wei Xueqin",
-      "period": "Graduation year: 2020"
+      "role": "",
+      "period": "Graduation year: 2020",
+      "status": ""
     },
     {
       "name": "MAO Yuheng",
+      "role": "",
       "period": "Graduation year: 2019",
       "status": "Associate Professor, Department of Biochemistry, College of Sports and Health, Guangzhou Sport University"
     },
     {
       "name": "AHMAD Ishaq",
-      "period": "Graduation year: 2019"
+      "role": "",
+      "period": "Graduation year: 2019",
+      "status": ""
     },
     {
       "name": "NG Tsz Tsun",
-      "status": "Application Scientist, Waters Hong Kong",
-      "period": "Graduation year: 2018"
+      "role": "",
+      "period": "Graduation year: 2018",
+      "status": "Application Scientist, Waters Hong Kong"
     },
     {
       "name": "WONG Ho Yi",
+      "role": "",
       "period": "Graduation year: 2018",
       "status": "Lecturer, Division of Science, Engineering and Health Studies, College of Professional and Continuing Education, The Hong Kong Polytechnic University"
     },
     {
       "name": "CHOI Yi Ching",
-      "period": "Graduation year: 2017"
+      "role": "",
+      "period": "Graduation year: 2017",
+      "status": ""
     },
     {
       "name": "Dr. Bin Hu",
+      "role": "",
       "period": "2010—2017",
       "status": "Professor, Jinan University, Guangzhou, China"
     },
     {
       "name": "TSOI Wing Yu Iris",
-      "period": "Graduation year: 2016"
+      "role": "",
+      "period": "Graduation year: 2016",
+      "status": ""
     },
     {
       "name": "DENG Jiewei",
+      "role": "",
       "period": "Graduation year: 2016",
       "status": "Associate Professor, School of Biomedicine, Guangdong University of Technology"
     },
     {
       "name": "WANG Haixing",
-      "period": "Graduation year: 2014"
+      "role": "",
+      "period": "Graduation year: 2014",
+      "status": ""
     },
     {
       "name": "GUO Bing",
+      "role": "",
       "period": "Graduation year: 2014",
       "status": "Associate Professor, Harbin Institute of Technology, Shenzhen"
     },
     {
       "name": "LAI Ying Han",
-      "period": "Graduation year: 2014"
+      "role": "",
+      "period": "Graduation year: 2014",
+      "status": ""
     }
   ]
 }
