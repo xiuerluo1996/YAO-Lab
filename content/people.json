@@ -13,7 +13,8 @@
       "name": "Weiwei Chen",
       "role": "Postdoctoral Fellow",
       "bio": "Chiral Powerlifting",
-      "photo": "/assets/uploads/wwei.c_2026-09-24-20.33.17_img_1914.jpeg"
+      "photo": "/assets/uploads/wwei.c_2026-09-24-20.33.17_img_1914.jpeg",
+      "period": "2025.08 – now"
     },
     {
       "prefix": "Dr.",
@@ -155,8 +156,8 @@
   "alumni": [
     {
       "name": "Dr. Qi Yi",
-      "role": "PhD",
-      "period": "2021-2026; Chief",
+      "role": "PhD; Chief",
+      "period": "2021-2026",
       "status": "WuXi AppTec"
     },
     {
@@ -306,27 +307,30 @@
     {
       "name": "Rui LIU",
       "role": "Research Associate",
-      "period": "2015 –  2017)"
+      "period": "2015 –  2017"
     },
     {
       "name": "Dr. Xiangying YU ",
       "role": "Postdoc",
-      "period": "2014 – 2017)"
+      "period": "2014 – 2017",
+      "status": "Associate Professor, Dongguan University of Technology"
     },
     {
-      "name": "RAHMAN Md Matiur",
+      "name": "Dr. RAHMAN Md Matiur",
       "role": "Research Associate",
       "period": "2014 - 2015"
     },
     {
-      "name": "Bo ZHENG",
+      "name": "Dr. Bo ZHENG",
       "role": "Research Associate",
-      "period": "2013 - 2015"
+      "period": "2013 - 2015",
+      "status": "Head of Department, Nikyang Enterprise Ltd."
     },
     {
-      "name": "Shu ZHANG ",
+      "name": "Dr. Shu ZHANG ",
       "role": "Research Associate",
-      "period": "2010 - 2013"
+      "period": "2010 - 2013",
+      "status": "Weill Cornell Medicine, MALDI manager"
     }
   ]
 }
