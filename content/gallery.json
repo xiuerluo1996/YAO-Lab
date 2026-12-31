@@ -1,6 +1,49 @@
 {
   "events": [
     {
+      "title": "Congratulations to Zhouyin on successfully completing his doctoral defense.",
+      "date": "2026-12-15",
+      "location": "The Hong Kong Polytechnic University",
+      "category": "award",
+      "cover": "/assets/uploads/zy.jpg"
+    },
+    {
+      "title": "LS Chrismas Party 2026",
+      "date": "2026-12-11",
+      "location": "Hotel Icon, Hong Kong",
+      "category": "lab",
+      "cover": "/assets/uploads/ls6.jpg",
+      "images": [
+        {
+          "image": "/assets/uploads/ls1.jpg"
+        },
+        {
+          "image": "/assets/uploads/ls2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Congratulations to Prof. Yao for obtaining LS Excellence Award (Research Output) 2026",
+      "date": "2026-12-11",
+      "location": "The Hong Kong Polytechnic University",
+      "category": "award",
+      "cover": "/assets/uploads/ls4.png"
+    },
+    {
+      "title": "Congratulations to Zhaochang for obtaining LS Outstanding Postgraduate Student Award 2026 (Research)",
+      "date": "2026-12-11",
+      "location": "The Hong Kong Polytechnic University",
+      "category": "award",
+      "cover": "/assets/uploads/ls3.jpg"
+    },
+    {
+      "title": "Congratulations to Feifan for obtaining LS Outstanding Postgraduate Student Award 2026 (Teaching)",
+      "date": "2026-12-11",
+      "location": "The Hong Kong Polytechnic University",
+      "category": "award",
+      "cover": "/assets/uploads/feifan-won-teaching-award.jpg"
+    },
+    {
       "title": " The 9th World Chinese Mass Spectrometry Conference (WCMSC)",
       "date": "2026-11-06",
       "location": "The Hong Kong Polytechnic University",
